@@ -52,7 +52,7 @@ Visit **http://localhost:5173** 🎉
 
 ## 🌐 Live Demo
 
-Visit the live application: **[Expense Tracker Live Demo](https://your-deployed-url.com)**
+Visit the live application: **[Expense Tracker Live Demo](https://expense-tracker-gamma-six-29.vercel.app/)**
 
 ---
 
